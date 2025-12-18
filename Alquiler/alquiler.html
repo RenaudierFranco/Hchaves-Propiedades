@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alquileres - H CHAVES PROPIEDADES</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="alquiler.css">
+</head>
+<body>
+
+<nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-h">H</span> CHAVES <span class="logo-sub">PROPIEDADES</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="#" class="active">Propiedades</a></li>
+                <li><a href="../Tasacion/tasacion.html">Tasaciones</a></li>
+                <li><a href="../Contacto/contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>Nuestras Propiedades</h1>
+            <p>Cada persona es unica, al igual que nuestras propiedades</p>
+        </div>
+    </header>
+
+    <div class="container listing-layout">
+        
+        <!-- Filtros -->
+        <aside class="sidebar">
+            <div class="filter-box">
+                <h3>Filtrar por</h3>
+                
+                <div class="filter-group">
+                    <h4>Tipo de Propiedad</h4>
+                    <label class="checkbox-container">Departamentos
+                        <input type="checkbox" checked>
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">Casas
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">Locales
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Modalidad</h4>
+                    <label class="checkbox-container">Alquiler
+                        <input type="checkbox" checked>
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">Venta
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Ubicación</h4>
+                    <select class="filter-select">
+                        <option>Todas las zonas</option>
+                        <option>Palermo</option>
+                        <option>Belgrano</option>
+                        <option>Caballito</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Precio (USD)</h4>
+                    <div class="price-range">
+                        <input type="number" placeholder="Mín">
+                        <span>-</span>
+                        <input type="number" placeholder="Máx">
+                    </div>
+                </div>
+
+                <button class="btn btn-primary btn-block">Aplicar Filtros</button>
+            </div>
+        </aside>
+
+        <main class="listing-content">
+            <div class="listing-header">
+                <span>Mostrando <strong>6</strong> resultados</span>
+                <select class="sort-select">
+                    <option>Más recientes</option>
+                    <option>Menor precio</option>
+                    <option>Mayor precio</option>
+                </select>
+            </div>
+
+            <!-- Propiedades -->
+            <div class="properties-grid">
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Depto">
+                        <span class="tag tag-rent">Alquiler</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Departamento 2 Ambientes</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Caballito, CABA</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 1 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 1 Baño</span>
+                            <span><i class="fas fa-ruler-combined"></i> 45 m²</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">$ 350.000 <small>ARS</small></span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loft">
+                        <span class="tag tag-rent">Alquiler</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Loft Moderno</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo Soho</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> Mono</span>
+                            <span><i class="fas fa-bath"></i> 1 Baño</span>
+                            <span><i class="fas fa-ruler-combined"></i> 50 m²</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 600</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa">
+                        <span class="tag tag-rent">Alquiler</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>PH Reciclado</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Villa Urquiza</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 2 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 1 Baño</span>
+                            <span><i class="fas fa-ruler-combined"></i> 80 m²</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 800</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Depto">
+                        <span class="tag tag-rent">Venta</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Departamento 2 Ambientes</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Caballito, CABA</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 1 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 1 Baño</span>
+                            <span><i class="fas fa-ruler-combined"></i> 45 m²</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">$ 350.000 <small>ARS</small></span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loft">
+                        <span class="tag tag-rent">Venta</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Loft Moderno</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo Soho</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> Mono</span>
+                            <span><i class="fas fa-bath"></i> 1 Baño</span>
+                            <span><i class="fas fa-ruler-combined"></i> 50 m²</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 600</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa">
+                        <span class="tag tag-rent">Venta</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>PH Reciclado</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Villa Urquiza</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 2 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 1 Baño</span>
+                            <span><i class="fas fa-ruler-combined"></i> 80 m²</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 800</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+
+            <div class="pagination">
+                <a href="#" class="page-link disabled">&laquo;</a>
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link">&raquo;</a>
+            </div>
+
+        </main>
+    </div>
+
+        <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-h">H</span> CHAVES <span class="logo-sub">PROPIEDADES</span>
+                </div>
+                <div class="contact-list">
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> 
+                        La Fuente 3160, Ciudad Autónoma de Buenos Aires
+                    </p>
+                    <p>
+                        <i class="fas fa-phone-alt"></i> 
+                        (011) 4918-8715 / 3330
+                    </p>
+                    <p>
+                        <i class="fas fa-envelope"></i> 
+                        hchavespropiedades@hotmail.com
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4>Propiedades</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Casas</a></li>
+                    <li><a href="#">Departamentos</a></li>
+                    <li><a href="#">Locales</a></li>
+                    <li><a href="#">Terrenos</a></li>
+                    <li><a href="#">Galpones</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 H CHAVES PROPIEDADES. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

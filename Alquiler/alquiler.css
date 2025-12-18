@@ -1,0 +1,234 @@
+/* --- Estilos exclusivos para página de Listados (Alquiler/Venta) --- */
+
+/* 1. Header de Página (Más compacto que el Hero del Home) */
+.page-header {
+    background: linear-gradient(rgba(48, 131, 220, 0.9), rgba(43, 48, 59, 0.8)), 
+                url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* 2. Layout Principal (Sidebar + Grilla) */
+.listing-layout {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; /* Para que el sidebar no se estire */
+    padding-bottom: 80px;
+}
+
+/* Sidebar de Filtros */
+.sidebar {
+    width: 280px;
+    flex-shrink: 0; /* No se encoge */
+}
+
+.filter-box {
+    background: var(--white);
+    padding: 25px;
+    border-radius: var(--border-radius);
+    border: 1px solid #eee;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    position: sticky; /* Se queda pegado al bajar */
+    top: 100px;
+}
+
+.filter-box h3 {
+    font-size: 1.1rem;
+    border-bottom: 2px solid var(--secondary-blue);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.filter-group { margin-bottom: 25px; }
+
+.filter-group h4 {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+/* Checkboxes personalizados */
+.checkbox-container {
+    display: block;
+    position: relative;
+    padding-left: 30px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: var(--text-light);
+    user-select: none;
+}
+
+.checkbox-container input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+}
+
+.checkmark {
+    position: absolute;
+    top: 2px;
+    left: 0;
+    height: 18px;
+    width: 18px;
+    background-color: #ffffff;
+    border-radius: 4px;
+}
+
+.checkbox-container:hover input ~ .checkmark { background-color: #ccc; }
+.checkbox-container input:checked ~ .checkmark { background-color: var(--secondary-blue); }
+
+.checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+}
+
+.checkbox-container input:checked ~ .checkmark:after {
+    display: block;
+    left: 6px;
+    top: 2px;
+    width: 4px;
+    height: 8px;
+    border: solid white;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Inputs de Filtro */
+.filter-select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    color: var(--text-light);
+}
+
+.price-range {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price-range input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+/* --- Opción 2: Fondo Gris Claro --- */
+.filter-box {
+    background-color: #e9ecef; /* Un gris un poco más oscuro que el fondo general */
+    border: 1px solid #d1d5db;
+}
+
+/* Los títulos se mantienen oscuros */
+.filter-box h3, 
+.filter-group h4 {
+    color: var(--text-dark);
+}
+
+/* Inputs con fondo blanco para contraste */
+.filter-select, 
+.price-range input {
+    background-color: var(--white);
+    border: 1px solid #ccc;
+}
+
+/* 3. Contenido Principal */
+.listing-content { flex: 1; }
+
+.listing-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.sort-select {
+    padding: 8px 15px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+    cursor: pointer;
+}
+
+/* 4. Paginación */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+.page-link {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--white);
+    border: 1px solid #eee;
+    border-radius: 4px;
+    color: var(--text-dark);
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.page-link:hover, .page-link.active {
+    background-color: var(--secondary-blue);
+    color: var(--white);
+    border-color: var(--secondary-blue);
+}
+
+.page-link.disabled {
+    background-color: #f9f9f9;
+    color: #ccc;
+    cursor: not-allowed;
+}
+
+/* 5. Responsive para Listado */
+@media (max-width: 768px) {
+    .listing-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        margin-bottom: 30px;
+    }
+    
+    .filter-box {
+        position: static; /* Quita el sticky en móvil */
+    }
+
+    .listing-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+}

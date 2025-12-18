@@ -1,0 +1,281 @@
+/* --- ESTILOS EXCLUSIVOS TASACIONES --- */
+
+/* 1. Header Minimalista (Fondo Gris Claro como la referencia) */
+.page-header {
+    background: linear-gradient(rgba(48, 131, 220, 0.9), rgba(43, 48, 59, 0.8)), 
+                url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    text-align: center;
+    color: var(--white);
+    margin-bottom: 50px;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.page-header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* 2. Sección Intro + Caja CTA */
+.intro-tasacion {
+    background-color: var(--white);
+    padding: 80px 0;
+}
+
+.intro-grid {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    justify-content: space-between;
+}
+
+.intro-text { flex: 1; }
+
+.intro-text h3 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.intro-text p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: var(--text-light);
+}
+
+/* Caja Azul Oscura a la derecha */
+.cta-box {
+    flex: 0 0 400px; /* Ancho fijo */
+    background-color: #2b303b; /* Color oscuro similar a la referencia */
+    padding: 50px 40px;
+    border-radius: 8px;
+    color: var(--white);
+    text-align: center;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* Detalle amarillo en la caja */
+.cta-box::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background-color: var(--accent-yellow);
+    border-radius: 8px 8px 0 0;
+}
+
+.cta-box h3 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--white);
+}
+
+.cta-box p {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.btn-white-outline {
+    display: inline-block;
+    padding: 12px 30px;
+    border: 2px solid var(--white);
+    color: var(--white);
+    text-transform: uppercase;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s;
+}
+
+.btn-white-outline:hover {
+    background-color: var(--white);
+    color: var(--primary-red);
+}
+
+/* 3. LÍNEA DE TIEMPO (Timeline) */
+.method-section {
+    background-color: #f9fafb; /* Fondo apenas gris */
+    position: relative;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: 60px auto 0;
+}
+
+/* La línea central vertical */
+.timeline::after {
+    content: '';
+    position: absolute;
+    width: 2px;
+    background-color: #e0e0e0; /* Línea gris */
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -1px;
+}
+
+.timeline-item {
+    padding: 10px 40px;
+    position: relative;
+    width: 50%;
+    box-sizing: border-box;
+}
+
+/* Elementos a la izquierda */
+.timeline-item.left { left: 0; text-align: right; }
+
+/* Elementos a la derecha */
+.timeline-item.right { left: 50%; text-align: left; }
+
+/* El Punto (Dot) central */
+.timeline-item::after {
+    content: '*'; /* Usamos un asterisco como en la referencia, o vacío '' */
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: var(--white);
+    border: 2px solid var(--secondary-blue); /* Borde azul */
+    border-radius: 50%;
+    top: 20px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: var(--secondary-blue);
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+.timeline-item.left::after { right: -16px; }
+.timeline-item.right::after { left: -16px; }
+
+/* Contenido de cada paso */
+.timeline-item .content {
+    padding: 20px 30px;
+    background-color: var(--white);
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.timeline-item:hover .content {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.icon-box {
+    font-size: 2rem;
+    color: var(--primary-red);
+    margin-bottom: 15px;
+}
+
+.timeline-item h4 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+}
+
+.timeline-item p {
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+/* 4. Formulario Oscuro (Estilo Baigun) */
+.form-dark-section {
+    background-color: #22262f; /* Fondo muy oscuro */
+    padding: 80px 0;
+    color: var(--white);
+}
+
+.form-dark-wrapper {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.form-dark-wrapper h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.form-dark-wrapper p {
+    color: #a0aec0;
+    margin-bottom: 40px;
+}
+
+.tasacion-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row input, .form-row select {
+    flex: 1;
+    background-color: transparent;
+    border: 1px solid #4a5568;
+    padding: 15px;
+    color: var(--white);
+    border-radius: 4px;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-row input:focus, .form-row select:focus {
+    border-color: var(--secondary-blue);
+    background-color: #22262f;
+}
+
+/* Botón enviar ancho completo */
+.form-action .btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+    margin-top: 10px;
+}
+
+/* RESPONSIVE PARA LÍNEA DE TIEMPO */
+@media (max-width: 768px) {
+    /* Intro */
+    .intro-grid { flex-direction: column; }
+    .cta-box { width: 100%; flex: auto; }
+
+    /* Timeline colapsada a una columna */
+    .timeline::after { left: 31px; } /* Mover línea a la izquierda */
+    
+    .timeline-item {
+        width: 100%;
+        padding-left: 70px; /* Espacio para la línea */
+        padding-right: 25px;
+    }
+    
+    .timeline-item.left, .timeline-item.right {
+        left: 0;
+        text-align: left; /* Todo alineado a la izquierda */
+    }
+
+    /* Ajustar posición de los puntos */
+    .timeline-item.left::after, .timeline-item.right::after {
+        left: 15px;
+    }
+
+    /* Formulario */
+    .form-row { flex-direction: column; }
+}

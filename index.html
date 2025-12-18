@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Icono de la pestaña del navegador -->
+    <link rel="shortcut icon" href="/assets/ico/bmw-logo.svg">
+    <title>Hchaves Propiedades</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-content">
+            <div class="logo">
+                <span class="logo-h">Hchaves</span><span class="logo-sub">PROPIEDADES</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" class="active">Inicio</a></li>
+                <li><a href="./Alquiler/alquiler.html">Propiedades</a></li>
+                <li><a href="./Tasacion/tasacion.html">Tasaciones</a></li>
+                <li><a href="./Contacto/contacto.html">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Inicio -->
+    <section class="section-full">
+
+        <div class="bg-cover" style="background-image: url(home.jpg);"></div>
+
+        <header class="hero">
+            <div class="container hero-content">
+                <h1>Invierte hoy en la<br>Casa de tus Sueños</h1>
+                <p>Encuentra el lugar perfecto para tu familia con el asesoramiento experto y la confianza de siempre.</p>
+            </div>
+        </header>
+
+        <!-- Buscador del inicio -->
+        <div class="search-section">
+            <div class="container">
+                <div class="search-box">
+                    <div class="input-group">
+                        <select>
+                            <option>Operación</option>
+                            <option>Alquiler</option>
+                            <option>Venta</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <select>
+                            <option>Tipo de Propiedad</option>
+                            <option>Casa</option>
+                            <option>Departamento</option>
+                            <option>Local</option>
+                            <option>Galpon</option>
+                            <option>Terreno</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" placeholder="Buscar por ubicación, dirección o calle">
+                    </div>
+                    <button class="btn btn-primary">Buscar</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inmuebles -->
+    <section class="section property-types">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explora nuestros inmuebles</h2>
+            </div>
+            
+            <div class="types-grid">
+                <div class="type-card">
+                    <div class="icon-circle"><i class="fas fa-home"></i></div>
+                    <h3>Casas</h3>
+                </div>
+                <div class="type-card">
+                    <div class="icon-circle"><i class="fas fa-building"></i></div>
+                    <h3>Departamentos</h3>
+                </div>
+                <div class="type-card">
+                    <div class="icon-circle"><i class="fas fa-city"></i></div>
+                    <h3>Galpones</h3>
+                </div>
+                <div class="type-card">
+                    <div class="icon-circle"><i class="fas fa-store"></i></div>
+                    <h3>Locales</h3>
+                </div>
+                <div class="type-card">
+                    <div class="icon-circle"><i class="fas fa-tree"></i></div>
+                    <h3>Terrenos</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propiedades Destacadas -->
+    <section class="section featured-properties">
+        <div class="container">
+            <div class="section-header">
+                <h2>Propiedades Destacadas</h2>
+            </div>
+
+            <!-- 1er Destacada -->
+            <div class="properties-grid">
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa con jardin">
+                        <span class="tag tag-rent">Alquiler</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Casa Familiar de Lujo</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo, Buenos Aires</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 4 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 3 Baños</span>
+                            <span><i class="fas fa-ruler-combined"></i> 240 m²</span>
+                            <span><i class="fas fa-car"></i> 2 Coch.</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 350,000</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2da Destacada -->
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa con jardin">
+                        <span class="tag tag-rent">Alquiler</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Residencia Estilo Clásico</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> San Isidro, Zona Norte</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 5 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 4 Baños</span>
+                            <span><i class="fas fa-ruler-combined"></i> 400 m²</span>
+                            <span><i class="fas fa-car"></i> 2 Coch.</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 2,500 / mes</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3er Destacada -->
+                <div class="property-card">
+                    <div class="prop-img">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Moderno">
+                        <span class="tag">Venta</span>
+                    </div>
+                    <div class="prop-details">
+                        <h3>Condominio Vista al Río</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Vicente López, Bs As</p>
+                        <div class="prop-features">
+                            <span><i class="fas fa-bed"></i> 3 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 2 Baños</span>
+                            <span><i class="fas fa-ruler-combined"></i> 120 m²</span>
+                            <span><i class="fas fa-car"></i> 1 Coch.</span>
+                        </div>
+                        <div class="prop-footer">
+                            <span class="price">USD 180,000</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver más</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contactanos -->
+    <section class="section contact-section" id="contacto">
+        <div class="container">
+            <div class="contact-wrapper">
+                
+                <div class="contact-text">
+                    <span class="subtitle">Hablemos hoy</span>
+                    <h2>¿Tenés alguna consulta?</h2>
+                    <p>Estamos aquí para ayudarte a encontrar tu próximo hogar o realizar la mejor inversión. Déjanos tus datos y un asesor se comunicará a la brevedad.</p>
+                    
+                    <div class="direct-channels">
+                        <div class="channel-item">
+                            <div class="channel-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div>
+                                <h5>Llámanos</h5>
+                                <span>(011) 4918-8715 / 3330</span>
+                            </div>
+                        </div>
+                        <div class="channel-item">
+                            <div class="channel-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h5>Escribinos</h5>
+                                <span>hchavespropiedades@hotmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-card">
+                    <form>
+                        <div class="form-group">
+                            <label>Nombre completo</label>
+                            <input type="text" placeholder="Ej: Juan Pérez" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="tucorreo@ejemplo.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Teléfono</label>
+                            <input type="tel" placeholder="Tu número de celular" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Mensaje</label>
+                            <textarea placeholder="¿En qué propiedad estás interesado?" rows="4"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Enviar Consulta</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <div class="logo">
+                    <span class="logo-h">Hchaves</span><span class="logo-sub">PROPIEDADES</span>
+                </div>
+                <div class="contact-list">
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> 
+                        La Fuente 3160, Ciudad Autónoma de Buenos Aires
+                    </p>
+                </div>
+                <div>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.8229381053143!2d-58.4421920847443!3d-34.659174303855565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb92c0b3b221%3A0x7050bbe2086d1994!2sChaves%20H%C3%A9ctor%20Propiedades!5e0!3m2!1ses-419!2sar!4v1766093809157!5m2!1ses-419!2sar" 
+                        width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4>Contactanos</h4>
+                <ul>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5491151773342" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            +54 9 11 5177-3342
+                        </a>
+                    </li><br>
+                    <li>
+                        <i class="fas fa-phone-alt"></i> 
+                        (011) 4918-8715 / 3330
+                    <li><br>
+                    <li>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hchavespropiedades@hotmail.com">
+                            <i class="fas fa-envelope"></i> 
+                            hchavespropiedades@hotmail.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4>Tambien estamos en</h4>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/hchavespropiedades/">
+                            <i class="fa-brands fa-instagram"></i>
+                            Instagram
+                        </a>
+                    </li><br>
+                    <li>
+                        <a href="https://www.facebook.com/people/H-Chaves-Propiedades/100063803602917/">
+                            <i class="fa-brands fa-facebook"></i>
+                            Facebook
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2025 H CHAVES PROPIEDADES. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Icono flotante de Whatsapp -->
+    <div class="whatsapp-icon">
+        <a href="https://api.whatsapp.com/send?phone=5491151773342"
+            target="_blank"
+            aria-label="WhatsApp">
+            
+            <svg xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 32 32"
+                aria-hidden="true">
+            <path fill="white"
+                d="M16 0C7.164 0 0 7.164 0 16c0 2.82.734 5.57 2.133 7.996L0 32l8.23-2.105A15.94 15.94 0 0 0 16 32c8.836 0 16-7.164 16-16S24.836 0 16 0zm0 29.09a13.06 13.06 0 0 1-6.664-1.84l-.477-.285-4.883 1.25 1.305-4.754-.309-.49A13.02 13.02 0 1 1 16 29.09zm7.545-9.816c-.41-.207-2.434-1.203-2.813-1.34-.379-.137-.656-.207-.93.207-.273.41-1.066 1.34-1.309 1.617-.242.273-.484.309-.895.102-.41-.207-1.734-.637-3.301-2.027-1.219-1.086-2.043-2.426-2.285-2.836-.242-.41-.027-.633.18-.84.184-.184.41-.484.617-.727.207-.242.273-.41.41-.684.137-.273.07-.512-.035-.719-.102-.207-.93-2.25-1.273-3.078-.336-.809-.676-.699-.93-.711-.242-.012-.512-.012-.785-.012-.273 0-.719.102-1.098.512-.379.41-1.445 1.41-1.445 3.434 0 2.027 1.48 3.984 1.684 4.258.207.273 2.91 4.441 7.047 6.227.984.426 1.75.68 2.348.871.988.316 1.887.27 2.598.164.793-.117 2.434-.996 2.777-1.957.344-.96.344-1.785.242-1.957-.098-.172-.379-.273-.789-.48z"/>
+            </svg>
+
+        </a>
+    </div>
+
+</body>
+</html>
