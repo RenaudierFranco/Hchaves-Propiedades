@@ -55,6 +55,25 @@ ul { list-style: none; }
     font-weight: 700;
 }
 
+/* VIDEO DE FONDO */
+.section-full video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* OVERLAY OSCURO */
+.section-full::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 2;
+}
+
 /* Secciones Fullpage */
 .section-full {
   min-height: 100vh;
@@ -144,6 +163,7 @@ ul { list-style: none; }
   position:fixed;
   top: 0;
   width: 100%;
+  height: 100px;
   background-color: rgba(255, 255, 255, 0.15);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -159,12 +179,14 @@ ul { list-style: none; }
 
 /* Logo */
 .logo {
-    font-size: 1.6rem;
-    font-weight: 800;
-    color: var(--primary-red);
     display: flex;
-    align-items: baseline;
-    letter-spacing: -1px;
+    align-items: center;
+}
+
+.logo img { 
+    height: 100px; 
+    width: auto; 
+    margin-top: -15px;
 }
 
 .logo-h {
@@ -201,8 +223,15 @@ ul { list-style: none; }
 /* --- 5. Hero Section --- */
 .hero {
     color: var(--white);
-    padding: 120px 0 180px; 
+    min-height: 100vh;        
+    padding: 0;           
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
+    position: relative;
+    z-index: 3;
 }
 
 .hero h1 {
@@ -221,12 +250,6 @@ ul { list-style: none; }
 }
 
 /* --- 6. Search Box --- */
-.search-section {
-    margin-top: -70px;
-    position: relative;
-    z-index: 10;
-}
-
 .search-box {
     background: var(--white);
     padding: 25px;
@@ -326,44 +349,20 @@ ul { list-style: none; }
     flex-wrap: wrap;
 }
 
-.type-card {
-    background: var(--white);
-    flex: 1;
-    min-width: 160px;
-    padding: 35px 20px;
-    border-radius: var(--border-radius);
-    text-align: center;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.03);
-    border: 1px solid #eee;
-    transition: all 0.3s ease;
-    cursor: pointer;
-}
-
 .type-card:hover { 
     transform: translateY(-5px);
     border-color: var(--accent-yellow);
 }
 
-.icon-circle {
-    width: 70px;
-    height: 70px;
-    background: #fff9e6;
-    color: var(--primary-red);
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0 auto 20px;
-    font-size: 1.8rem;
-    transition: all 0.3s;
+.icon-circle img {
+    width: 200px;       /* ancho mayor */
+    height: 400px;      /* alto mayor para que se vean verticales */
+    object-fit: cover;  /* recorta la imagen si no encaja en la proporción */
+    border-radius: 8px; /* opcional: esquinas redondeadas */
 }
 
-.type-card:hover .icon-circle {
-    background: var(--primary-red);
-    color: var(--accent-yellow);
-}
 
-.type-card h3 { font-size: 1.1rem; margin-bottom: 5px; color: var(--text-dark); }
+.type-card h3 { font-size: 1.1rem; margin-bottom: 5px; color: var(--text-dark); text-align: center; }
 
 /* --- 9. Propiedades Destacadas --- */
 .properties-grid {
@@ -573,7 +572,7 @@ ul { list-style: none; }
 
 /* --- 11. Footer --- */
 .main-footer {
-    background-color: #D92525;
+    background-color: #3083DC;
     color: #ffffff;
     padding-top: 70px;
     margin-top: 50px;
@@ -634,12 +633,12 @@ ul { list-style: none; }
 }
 
 .footer-bottom {
-    background-color: #ac0505;
+    background-color: #1c4c96;
     padding: 20px 0;
     text-align: center;
     font-size: 0.85rem;
     color: #ffff;
-    border-top: 1px solid #ac0505;
+    border-top: 1px solid #1c4c96;
 }
 
 /* --- 12. Responsive (Móviles) --- */

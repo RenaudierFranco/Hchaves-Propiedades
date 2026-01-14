@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Icono de la pestaña del navegador -->
-    <link rel="shortcut icon" href="/assets/ico/bmw-logo.svg">
+    <link rel="shortcut icon" href="/assets/ico/logo.svg">
     <title>Hchaves Propiedades</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -16,8 +16,11 @@
     <nav class="navbar">
         <div class="container nav-content">
             <div class="logo">
-                <span class="logo-h">Hchaves</span><span class="logo-sub">PROPIEDADES</span>
+                <a href="/">
+                    <img src="/assets/ico/logo.svg" alt="Hchaves Propiedades">
+                </a>
             </div>
+
             <ul class="nav-links">
                 <li><a href="#" class="active">Inicio</a></li>
                 <li><a href="./Alquiler/alquiler.html">Propiedades</a></li>
@@ -30,43 +33,57 @@
     <!-- Inicio -->
     <section class="section-full">
 
-        <div class="bg-cover" style="background-image: url(home.jpg);"></div>
+        <video autoplay muted loop playsinline disablePictureInPicture>
+            <source src="assets\video\TorreEspacial.mp4" type="video/mp4">
+            Tu navegador no soporta videos HTML5
+        </video>
 
         <header class="hero">
             <div class="container hero-content">
-                <h1>Invierte hoy en la<br>Casa de tus Sueños</h1>
-                <p>Encuentra el lugar perfecto para tu familia con el asesoramiento experto y la confianza de siempre.</p>
+                <a>
+                    <img src="assets\img\buscador.png" width="1000" height="350">
+                </a>
             </div>
-        </header>
 
-        <!-- Buscador del inicio -->
-        <div class="search-section">
             <div class="container">
                 <div class="search-box">
+
                     <div class="input-group">
-                        <select>
-                            <option>Operación</option>
-                            <option>Alquiler</option>
-                            <option>Venta</option>
+                        <select id="operacion">
+                            <option value="" disabled selected>Tipo de Operacion</option>
+                            <option value="alquiler">Alquiler</option>
+                            <option value="venta">Venta</option>
                         </select>
                     </div>
+
                     <div class="input-group">
-                        <select>
-                            <option>Tipo de Propiedad</option>
-                            <option>Casa</option>
-                            <option>Departamento</option>
-                            <option>Local</option>
-                            <option>Galpon</option>
-                            <option>Terreno</option>
+                        <select id="tipo">
+                            <option value="" disabled selected>Tipo de Propiedad</option>
+                            <option value="casa">Casa</option>
+                            <option value="departamento">Departamento</option>
+                            <option value="local">Local</option>
+                            <option value="galpon">Galpón</option>
+                            <option value="terreno">Terreno</option>
                         </select>
                     </div>
+
                     <div class="input-group">
-                        <input type="text" placeholder="Buscar por ubicación, dirección o calle">
+                        <input
+                            type="text"
+                            id="ubicacion"
+                            placeholder="Buscar por ubicación"
+                        >
                     </div>
-                    <button class="btn btn-primary">Buscar</button>
+
+                    <button class="btn btn-primary" onclick="buscarPropiedades()">
+                        Buscar
+                    </button>
+
                 </div>
             </div>
-        </div>
+
+        </header>
+
     </section>
 
     <!-- Inmuebles -->
@@ -78,23 +95,35 @@
             
             <div class="types-grid">
                 <div class="type-card">
-                    <div class="icon-circle"><i class="fas fa-home"></i></div>
+                    <div class="icon-circle">
+                        <img src="/assets/img/casa.jpg" alt="Casas">
+                    </div>
                     <h3>Casas</h3>
                 </div>
+
                 <div class="type-card">
-                    <div class="icon-circle"><i class="fas fa-building"></i></div>
+                    <div class="icon-circle">
+                        <img src="/assets/img/departamento.jpg" alt="Casas">
+                    </div>
                     <h3>Departamentos</h3>
                 </div>
+
                 <div class="type-card">
-                    <div class="icon-circle"><i class="fas fa-city"></i></div>
+                    <div class="icon-circle">
+                        <img src="/assets/img/galpon.jpg" alt="Casas">
+                    </div>
                     <h3>Galpones</h3>
                 </div>
                 <div class="type-card">
-                    <div class="icon-circle"><i class="fas fa-store"></i></div>
+                    <div class="icon-circle">
+                        <img src="/assets/img/local.jpg" alt="Casas">
+                    </div>
                     <h3>Locales</h3>
                 </div>
                 <div class="type-card">
-                    <div class="icon-circle"><i class="fas fa-tree"></i></div>
+                    <div class="icon-circle">
+                        <img src="/assets/img/terreno.jpg" alt="Casas">
+                    </div>
                     <h3>Terrenos</h3>
                 </div>
             </div>
@@ -186,7 +215,7 @@
                 <div class="contact-text">
                     <span class="subtitle">Hablemos hoy</span>
                     <h2>¿Tenés alguna consulta?</h2>
-                    <p>Estamos aquí para ayudarte a encontrar tu próximo hogar o realizar la mejor inversión. Déjanos tus datos y un asesor se comunicará a la brevedad.</p>
+                    <p>Estamos aquí para ayudarte a encontrar tu próximo hogar o realizar la mejor inversión.</p>
                     
                     <div class="direct-channels">
                         <div class="channel-item">
@@ -205,29 +234,6 @@
                         </div>
                     </div>
                 </div>
-
-                <div class="contact-form-card">
-                    <form>
-                        <div class="form-group">
-                            <label>Nombre completo</label>
-                            <input type="text" placeholder="Ej: Juan Pérez" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Email</label>
-                            <input type="email" placeholder="tucorreo@ejemplo.com" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Teléfono</label>
-                            <input type="tel" placeholder="Tu número de celular" required>
-                        </div>
-                        <div class="form-group">
-                            <label>Mensaje</label>
-                            <textarea placeholder="¿En qué propiedad estás interesado?" rows="4"></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary btn-block">Enviar Consulta</button>
-                    </form>
-                </div>
-
             </div>
         </div>
     </section>
@@ -237,7 +243,9 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <div class="logo">
-                    <span class="logo-h">Hchaves</span><span class="logo-sub">PROPIEDADES</span>
+                    <a href="/">
+                        <img src="/assets/ico/logo.svg" alt="Hchaves Propiedades">
+                    </a>
                 </div>
                 <div class="contact-list">
                     <p>

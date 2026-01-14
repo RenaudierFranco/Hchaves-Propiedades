@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alquileres - H CHAVES PROPIEDADES</title>
+    <link rel="shortcut icon" href="/assets/ico/logo.svg">
+    <title>Hchaves Propiedades</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
@@ -15,8 +16,11 @@
 <nav class="navbar">
         <div class="container nav-content">
             <div class="logo">
-                <span class="logo-h">H</span> CHAVES <span class="logo-sub">PROPIEDADES</span>
+                <a href="/">
+                    <img src="/assets/ico/logo.svg" alt="Hchaves Propiedades">
+                </a>
             </div>
+
             <ul class="nav-links">
                 <li><a href="../index.html">Inicio</a></li>
                 <li><a href="#" class="active">Propiedades</a></li>
@@ -42,15 +46,23 @@
                 
                 <div class="filter-group">
                     <h4>Tipo de Propiedad</h4>
-                    <label class="checkbox-container">Departamentos
+                    <label class="checkbox-container">Casa
                         <input type="checkbox" checked>
                         <span class="checkmark"></span>
                     </label>
-                    <label class="checkbox-container">Casas
+                    <label class="checkbox-container">Departamento
                         <input type="checkbox">
                         <span class="checkmark"></span>
                     </label>
-                    <label class="checkbox-container">Locales
+                    <label class="checkbox-container">Local
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">Galpon
+                        <input type="checkbox">
+                        <span class="checkmark"></span>
+                    </label>
+                    <label class="checkbox-container">Terreno
                         <input type="checkbox">
                         <span class="checkmark"></span>
                     </label>
@@ -102,127 +114,47 @@
             </div>
 
             <!-- Propiedades -->
-            <div class="properties-grid">
+            <div class="properties-grid" id="propertiesGrid"></div>
                 <div class="property-card">
                     <div class="prop-img">
-                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Depto">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa con jardin">
                         <span class="tag tag-rent">Alquiler</span>
                     </div>
                     <div class="prop-details">
-                        <h3>Departamento 2 Ambientes</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Caballito, CABA</p>
+                        <h3>Casa Familiar de Lujo</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo, Buenos Aires</p>
                         <div class="prop-features">
-                            <span><i class="fas fa-bed"></i> 1 Hab.</span>
-                            <span><i class="fas fa-bath"></i> 1 Baño</span>
-                            <span><i class="fas fa-ruler-combined"></i> 45 m²</span>
+                            <span><i class="fas fa-bed"></i> 4 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 3 Baños</span>
+                            <span><i class="fas fa-ruler-combined"></i> 240 m²</span>
+                            <span><i class="fas fa-car"></i> 2 Coch.</span>
                         </div>
                         <div class="prop-footer">
-                            <span class="price">$ 350.000 <small>ARS</small></span>
-                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                            <span class="price">USD 350,000</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver más</a>
                         </div>
                     </div>
                 </div>
 
                 <div class="property-card">
                     <div class="prop-img">
-                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loft">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa con jardin">
                         <span class="tag tag-rent">Alquiler</span>
                     </div>
                     <div class="prop-details">
-                        <h3>Loft Moderno</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo Soho</p>
+                        <h3>Casa Familiar de Lujo</h3>
+                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo, Buenos Aires</p>
                         <div class="prop-features">
-                            <span><i class="fas fa-bed"></i> Mono</span>
-                            <span><i class="fas fa-bath"></i> 1 Baño</span>
-                            <span><i class="fas fa-ruler-combined"></i> 50 m²</span>
+                            <span><i class="fas fa-bed"></i> 4 Hab.</span>
+                            <span><i class="fas fa-bath"></i> 3 Baños</span>
+                            <span><i class="fas fa-ruler-combined"></i> 240 m²</span>
+                            <span><i class="fas fa-car"></i> 2 Coch.</span>
                         </div>
                         <div class="prop-footer">
-                            <span class="price">USD 600</span>
-                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
+                            <span class="price">USD 350,000</span>
+                            <a href="#" class="btn btn-primary btn-sm">Ver más</a>
                         </div>
                     </div>
-                </div>
-
-                <div class="property-card">
-                    <div class="prop-img">
-                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa">
-                        <span class="tag tag-rent">Alquiler</span>
-                    </div>
-                    <div class="prop-details">
-                        <h3>PH Reciclado</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Villa Urquiza</p>
-                        <div class="prop-features">
-                            <span><i class="fas fa-bed"></i> 2 Hab.</span>
-                            <span><i class="fas fa-bath"></i> 1 Baño</span>
-                            <span><i class="fas fa-ruler-combined"></i> 80 m²</span>
-                        </div>
-                        <div class="prop-footer">
-                            <span class="price">USD 800</span>
-                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="property-card">
-                    <div class="prop-img">
-                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Depto">
-                        <span class="tag tag-rent">Venta</span>
-                    </div>
-                    <div class="prop-details">
-                        <h3>Departamento 2 Ambientes</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Caballito, CABA</p>
-                        <div class="prop-features">
-                            <span><i class="fas fa-bed"></i> 1 Hab.</span>
-                            <span><i class="fas fa-bath"></i> 1 Baño</span>
-                            <span><i class="fas fa-ruler-combined"></i> 45 m²</span>
-                        </div>
-                        <div class="prop-footer">
-                            <span class="price">$ 350.000 <small>ARS</small></span>
-                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="property-card">
-                    <div class="prop-img">
-                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Loft">
-                        <span class="tag tag-rent">Venta</span>
-                    </div>
-                    <div class="prop-details">
-                        <h3>Loft Moderno</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Palermo Soho</p>
-                        <div class="prop-features">
-                            <span><i class="fas fa-bed"></i> Mono</span>
-                            <span><i class="fas fa-bath"></i> 1 Baño</span>
-                            <span><i class="fas fa-ruler-combined"></i> 50 m²</span>
-                        </div>
-                        <div class="prop-footer">
-                            <span class="price">USD 600</span>
-                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="property-card">
-                    <div class="prop-img">
-                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Casa">
-                        <span class="tag tag-rent">Venta</span>
-                    </div>
-                    <div class="prop-details">
-                        <h3>PH Reciclado</h3>
-                        <p class="location"><i class="fas fa-map-marker-alt"></i> Villa Urquiza</p>
-                        <div class="prop-features">
-                            <span><i class="fas fa-bed"></i> 2 Hab.</span>
-                            <span><i class="fas fa-bath"></i> 1 Baño</span>
-                            <span><i class="fas fa-ruler-combined"></i> 80 m²</span>
-                        </div>
-                        <div class="prop-footer">
-                            <span class="price">USD 800</span>
-                            <a href="#" class="btn btn-primary btn-sm">Ver</a>
-                        </div>
-                    </div>
-                </div>
-
                 </div>
 
             <div class="pagination">
@@ -236,36 +168,66 @@
         </main>
     </div>
 
-        <footer class="main-footer">
+    <!-- Footer -->
+    <footer class="main-footer">
         <div class="container footer-grid">
             <div class="footer-col">
                 <div class="logo">
-                    <span class="logo-h">H</span> CHAVES <span class="logo-sub">PROPIEDADES</span>
-                </div>
+                <a href="/">
+                    <img src="/assets/ico/logo.svg" alt="Hchaves Propiedades">
+                </a>
+            </div>
                 <div class="contact-list">
                     <p>
                         <i class="fas fa-map-marker-alt"></i> 
                         La Fuente 3160, Ciudad Autónoma de Buenos Aires
                     </p>
-                    <p>
-                        <i class="fas fa-phone-alt"></i> 
-                        (011) 4918-8715 / 3330
-                    </p>
-                    <p>
-                        <i class="fas fa-envelope"></i> 
-                        hchavespropiedades@hotmail.com
-                    </p>
+                </div>
+                <div>
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.8229381053143!2d-58.4421920847443!3d-34.659174303855565!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb92c0b3b221%3A0x7050bbe2086d1994!2sChaves%20H%C3%A9ctor%20Propiedades!5e0!3m2!1ses-419!2sar!4v1766093809157!5m2!1ses-419!2sar" 
+                        width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
                 </div>
             </div>
 
             <div class="footer-col links-col">
-                <h4>Propiedades</h4>
-                <ul class="footer-links">
-                    <li><a href="#">Casas</a></li>
-                    <li><a href="#">Departamentos</a></li>
-                    <li><a href="#">Locales</a></li>
-                    <li><a href="#">Terrenos</a></li>
-                    <li><a href="#">Galpones</a></li>
+                <h4>Contactanos</h4>
+                <ul>
+                    <li>
+                        <a href="https://api.whatsapp.com/send?phone=5491151773342" target="_blank">
+                            <i class="fa-brands fa-whatsapp"></i>
+                            +54 9 11 5177-3342
+                        </a>
+                    </li><br>
+                    <li>
+                        <i class="fas fa-phone-alt"></i> 
+                        (011) 4918-8715 / 3330
+                    <li><br>
+                    <li>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hchavespropiedades@hotmail.com">
+                            <i class="fas fa-envelope"></i> 
+                            hchavespropiedades@hotmail.com
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="footer-col links-col">
+                <h4>Tambien estamos en</h4>
+                <ul>
+                    <li>
+                        <a href="https://www.instagram.com/hchavespropiedades/">
+                            <i class="fa-brands fa-instagram"></i>
+                            Instagram
+                        </a>
+                    </li><br>
+                    <li>
+                        <a href="https://www.facebook.com/people/H-Chaves-Propiedades/100063803602917/">
+                            <i class="fa-brands fa-facebook"></i>
+                            Facebook
+                        </a>
+                    </li>
                 </ul>
             </div>
         </div>
