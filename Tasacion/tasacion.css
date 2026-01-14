@@ -3,7 +3,7 @@
 /* 1. Header Minimalista (Fondo Gris Claro como la referencia) */
 .page-header {
     background: linear-gradient(rgba(43, 48, 59, 0.8)), 
-                url('/assets/img/torreEspacial.jpg');
+                url('../assets/img/torreEspacial.jpg');
     background-size: cover;
     background-position: center;
     padding: 80px 0;

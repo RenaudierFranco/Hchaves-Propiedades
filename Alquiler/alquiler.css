@@ -3,7 +3,7 @@
 /* 1. Header de Página (Más compacto que el Hero del Home) */
 .page-header {
     background: linear-gradient(rgba(43, 48, 59, 0.8)), 
-                url('/assets/img/torreEspacial.jpg');
+                url('../assets/img/torreEspacial.jpg');
     background-size: cover;
     background-position: center;
     padding: 80px 0;
